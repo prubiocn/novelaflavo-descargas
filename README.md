@@ -1,2 +1,5 @@
-# writerforge-descargas
-Instaladores de WriterForge. Descarga en https://familiaforge.com/descargar/
+# NovelaFlavo
+
+Instaladores de NovelaFlavo para Windows y Linux. Descárgalos desde <https://familiaflavo.com/novelaflavo/>.
+
+Soporte: soporte@familiaflavo.com
